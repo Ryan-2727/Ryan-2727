@@ -1,7 +1,7 @@
 # Ryan | Research Portfolio
 
 **Communications Engineering Undergraduate**  
-Beijing Jiaotong University (Weihai Campus) · Expected graduation in 2028
+Beijing Jiaotong University· Expected graduation in 2028
 
 ## Research Interests
 
