@@ -25,7 +25,7 @@ Interactive 3D radio propagation and OFDM sensing workstation using Sionna RT, w
 
 [Demo](https://github.com/Ryan-2727/RadioTwin-6G/blob/main/docs/demo.md) · [Research results](https://github.com/Ryan-2727/RadioTwin-6G/blob/main/docs/core-results.md) · [Methodology](https://github.com/Ryan-2727/RadioTwin-6G/blob/main/docs/research-methodology.md)
 
-<a href="https://github.com/Ryan-2727/RadioTwin-6G/blob/main/docs/workstation-v7.0-offline-osm-3d.png"><img src="https://raw.githubusercontent.com/Ryan-2727/RadioTwin-6G/main/docs/workstation-v7.0-offline-osm-3d.png" alt="RadioTwin-6G 3D review of an archived mapped-road experiment" width="320"></a>
+<a href="https://github.com/Ryan-2727/RadioTwin-6G/blob/main/docs/workstation-v7.0-ray-tracing.png"><img src="https://raw.githubusercontent.com/Ryan-2727/RadioTwin-6G/main/docs/workstation-v7.0-ray-tracing.png" alt="RadioTwin-6G ray-tracing workstation showing direct and reflected radio paths" width="320"></a>
 
 ### [OFDM Wireless Communication Simulator](https://github.com/Ryan-2727/OFDM-Wireless-Communication-Simulator)
 
